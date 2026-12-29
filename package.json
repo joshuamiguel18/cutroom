@@ -1,0 +1,10 @@
+{
+  "name": "cutroom",
+  "version": "1.0.0",
+  "description": "Cutroom: template-driven video auto-editor. Voiceover + footage in, captioned and cut video out.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js --open"
+  }
+}

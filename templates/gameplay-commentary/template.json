@@ -1,0 +1,80 @@
+{
+  "id": "gameplay-commentary",
+  "name": "Gameplay Commentary",
+  "version": "1.0.0",
+  "description": "Gameplay fills the screen and changes shot every few seconds while you talk. Pauses and um/uh are cut out, punch words get zooms, shakes and sound effects, and big word-by-word captions light up as you speak.",
+  "pipeline": "voiceover-broll",
+
+  "inputs": {
+    "voice":  { "label": "Voiceover", "hint": "Your recording (MP3, WAV, M4A, or a video with your voice)." },
+    "script": { "label": "Script (optional)", "hint": "Paste what you said for word-perfect captions. Put *stars* around words (or write them in CAPS) to make them pop." },
+    "clips":  { "label": "Gameplay clips", "hint": "Plays in this order, each clip picks up where it left off." },
+    "music":  { "label": "Background music", "hint": "Optional. Loops, and gets quieter when you talk." },
+    "sfx":    { "label": "Sound effects", "hint": "Built-in sounds are ready. Add your own too." },
+    "images": { "label": "Meme images", "hint": "Pick a word in the transcript to pop an image up on it." },
+    "avatar": { "label": "Avatar or logo", "hint": "Optional. Stays in a corner the whole video." }
+  },
+
+  "defaults": {
+    "aspect": "9:16",
+    "layout": "full",
+    "fit": "crop",
+    "pauseGap": 0.4,
+    "pad": 0.08,
+    "removeFillers": true,
+    "shotMin": 2.5,
+    "shotMax": 6,
+    "autoZoom": true,
+    "autoSfx": true,
+    "zoomGap": 2.2,
+    "sfxGap": 5,
+    "zoomPunch": 1.25,
+    "zoomShake": 1.45,
+    "captions": true,
+    "captionMode": "word",
+    "captionWords": 3,
+    "captionSize": 1,
+    "captionPos": 0.68,
+    "captionFont": "Arial Black",
+    "captionUpper": true,
+    "captionOutline": 1,
+    "captionColor": "#FFFFFF",
+    "highlightColor": "#FFE11A",
+    "emphColor": "#FF3B30",
+    "emoji": false,
+    "gameVolume": 0,
+    "musicVolume": 0.15,
+    "sfxVolume": 0.8,
+    "duckMusic": true,
+    "avatarCorner": "br",
+    "avatarSize": 1,
+    "model": "base.en"
+  },
+
+  "autoEffects": {
+    "strong": { "zoom": "shake", "sfx": "boom" },
+    "medium": { "zoomCycle": ["punch", "punch", "shake"], "sfx": "whoosh", "sfxEvery": 3 },
+    "fillers": ["um", "umm", "ummm", "uh", "uhh", "uhm", "erm", "er", "ah", "ahh", "hmm", "hm", "mm", "mhm", "eh"],
+    "punchWords": [
+      "literally", "actually", "seriously", "honestly", "worst", "worse", "best", "insane", "crazy", "terrible", "horrible", "awful",
+      "ridiculous", "stupid", "dumb", "broken", "scam", "scammed", "scammers", "robux", "free", "money", "pay", "paid", "expensive",
+      "million", "millions", "billion", "never", "ever", "nobody", "everybody", "everyone", "everything", "nothing", "always", "why",
+      "ban", "banned", "banning", "hacker", "hackers", "exploiter", "exploiters", "exploit", "lag", "laggy", "bug", "bugs", "glitch",
+      "glitched", "update", "updates", "admin", "admins", "noob", "noobs", "toxic", "bro", "cringe", "wow", "stop", "wait", "huge",
+      "impossible", "unfair", "rigged", "dead", "died", "rage", "mad", "angry", "hate", "finally", "zero", "hundred", "thousand",
+      "thousands", "gamepass", "gamepasses", "premium", "limited", "limiteds", "obby", "tycoon", "simulator", "bacon", "trash",
+      "garbage", "greedy", "lazy"
+    ]
+  },
+
+  "settings": [
+    "aspect", "fit",
+    "voiceSpeed", "voicePitch",
+    "pauseGap", "pad", "removeFillers", "shotMin", "shotMax",
+    "insertMax", "insertVolume", "autoMemes", "memeGap", "memeDur", "memeSize", "memePos", "memeSfx", "popNumbers", "popColor", "popSize",
+    "autoZoom", "autoSfx", "zoomGap", "sfxGap", "zoomPunch", "zoomShake",
+    "captions", "captionWords", "captionSize", "captionPos", "captionFont", "captionUpper", "captionOutline", "captionColor", "highlightColor", "emphColor",
+    "musicVolume", "duckMusic", "sfxVolume", "gameVolume",
+    "avatarCorner", "avatarSize", "model"
+  ]
+}

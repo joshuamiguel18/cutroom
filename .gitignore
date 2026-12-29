@@ -1,0 +1,18 @@
+# Your own videos, recordings and exports stay on this PC
+projects/
+
+# Meme library: Cutroom makes the starter stickers itself; your own memes stay on this PC
+library/
+
+# Built-in backgrounds: drawn again the first time each one is used
+backgrounds/
+
+# Temporary and private files
+node_modules/
+*.tmp
+*.log
+.env
+.env.*
+.claude/
+Thumbs.db
+desktop.ini
